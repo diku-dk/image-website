@@ -19,4 +19,4 @@ The crazyflie platform cannot support very powerful sensors or onboard computing
 
 You might find following files useful for printing replacements:
 
-* [Supporting leg]({{ site.baseurl }}{% link robotlab/assets/3d/supportingLeg.zip %}): adapted by Simon Krogh Anderson and Jakob Svejgaard Due.
+* [Supporting leg](assets/3d/supportingLeg.zip): adapted by Simon Krogh Anderson and Jakob Svejgaard Due.
