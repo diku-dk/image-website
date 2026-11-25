@@ -163,14 +163,14 @@
 #   supervisor: Hang Yin
 #   contact: hayi@di.ku.dk
 - title: 'Robots in the Lab: Automating Science So Scientists Can Focus on Discovery'
-   image: assets/img/projects/robots-in-the-lab-automating-science-so-scientists-can-focus.png
-   topics:
-   - Robotics
-   levels:
-   - Bachelor Thesis
-   - Master Project
-   - Master Thesis
-   status: open
+  image: assets/img/projects/robots-in-the-lab-automating-science-so-scientists-can-focus.png
+  topics:
+  - Robotics
+  levels:
+  - Bachelor Thesis
+  - Master Project
+  - Master Thesis
+  status: open
   description: 'Put robot arms to work in real scientific workflows: automate mundane but fundamental labour works so scientists can focus on discovery.'
   supervisor: Hang Yin
   contact: hayi@di.ku.dk
