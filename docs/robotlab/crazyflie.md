@@ -15,3 +15,8 @@ The crazyflie platform cannot support very powerful sensors or onboard computing
 * Mount [Mocap]({{ site.baseurl }}{% link robotlab/optitrack.md %}) markers on the drone; Read and redirect the tracked frame position to the dron via antennas.
 * Mount the lighthouse positioning deck to the drones; Use the [lighthouse](https://www.bitcraze.io/documentation/tutorials/getting-started-with-lighthouse/) system to let the drone make sense of its location. The location data can be broadcasted from the drone to computers for the usage of algorithms.
 
+## Useful resources
+
+You might find following files useful for printing replacements:
+
+* [Supporting leg]({{ site.baseurl }}{% link robotlab/assets/3d/supportingLeg.zip %}): adapted by Simon Krogh Anderson and Jakob Svejgaard Due.
