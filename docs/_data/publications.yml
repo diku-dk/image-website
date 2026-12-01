@@ -6,10 +6,14 @@
   author: L Khaertdinova, A Anikina, C Mello-Thoms, B Ibragimov
   year: 2026
   journal: International Conference on Medical Image Computing and Computer-Assisted …
-- title: 'MedPruner: Training-Free Hierarchical Token Pruning for Efficient 3D Medical Image Understanding in Vision-Language Models'
+- title: 'MedPruner: Training-free hierarchical token pruning for efficient 3D medical image understanding in vision-language models'
   author: S Liu, Z Ye, Y Lin, C Hu, W Geng, X Han, B Ibragimov, Y Zheng, Y Yuan
   year: 2026
   journal: International Conference on Medical Image Computing and Computer-Assisted …
+- title: Phase segmentation of a percutaneous medical procedure
+  author: E Ayvali, B IBRAGIMOV
+  year: 2026
+  journal: US Patent App. 19/658
 - title: Deep Learning‐Based Automated Bowel Wall Thickness Measurement in Intestinal Ultrasound for Inflammatory Bowel Disease
   author: JH Karrer, J Ruiz‐Molsgaard, BL Møller, J Burisch, GR Madsen, K Theede, ...
   authors_full: Jakob Hestbjerg Karrer, Jonatan Ruiz‐Molsgaard, Bjørn Leth Møller, Johan Burisch, Gorm Roager Madsen, Klaus Theede, Johan Fremberg Ilvemark, Bobby Zhao Sheng Lo, Bulat Ibragimov, Trine Boysen
@@ -39,10 +43,6 @@
   authors_full: Erik Gudmann Steuble Brandt, Felix Christoph Müller, Yousef JW Nielsen, Anne Marie Ewald, Bulat Ibragimov, Henrik Thomsen, Anders Rodell, Michael Brun Andersen
   year: 2026
   journal: Acta Radiologica
-- title: Phase segmentation of a percutaneous medical procedure
-  author: E Ayvali, B IBRAGIMOV
-  year: 2026
-  journal: US Patent
 - title: 'Reduced beam hardening in urogenital imaging with photon-counting CT: a retrospective direct comparison with conventional CT'
   author: EGS Brandt, FC Müller, YJW Nielsen, AM Ewald, B Ibragimov, H Thomsen, ...
   authors_full: Erik Gudmann Steuble Brandt, Felix Christoph Müller, Yousef JW Nielsen, Anne Marie Ewald, Bulat Ibragimov, Henrik Thomsen, Anders Rodell, Michael Brun Andersen
@@ -53,6 +53,10 @@
   authors_full: Shaqayeq Ramezanzade, Tudor Laurentiu Dascalu, Azam Bakhshandeh, Sergio E Uribe, Bulat Ibragimov, Lars Bjørndal
   year: 2026
   journal: International Endodontic Journal
+- title: '4429 Integrating eye-tracking into abdominal CT segmentation: a pilot study'
+  author: L Khaertdinova, IR Vogelius, AL Appelt, B Ibragimov
+  year: 2026
+  journal: Radiotherapy and Oncology 218, S1605-S1606
 - title: 'GPU Memory and Utilization Estimation for Training-Aware Resource Management: Opportunities and Limitations'
   author: E Yousefzadeh-Asl-Miandoab, R Karimzadeh, D Yorulmaz, B Ibragimov, ...
   authors_full: Ehsan Yousefzadeh-Asl-Miandoab, Reza Karimzadeh, Danyal Yorulmaz, Bulat Ibragimov, Pınar Tözün
@@ -200,10 +204,6 @@
   authors_full: Gašper Podobnik, Bulat Ibragimov, Elias Tappeiner, Chanwoong Lee, Jin Sung Kim, Zacharia Mesbah, Romain Modzelewski, Yihao Ma, Fan Yang, Mikołaj Rudecki, Marek Wodziński, Primož Peterlin, Primož Strojan, Tomaž Vrtovec
   year: 2024
   journal: Radiotherapy and Oncology
-- title: 'Learn Together Stop Apart: An Inclusive Approach to Ensemble Pruning'
-  author: B Ibragimov, G Gusev
-  year: 2024
-  journal: Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and …
 - title: 'AI-initiated second opinions: a framework for advanced caries treatment planning'
   author: T Dascalu, S Ramezanzade, A Bakhshandeh, L Bjørndal, B Ibragimov
   year: 2024
@@ -414,10 +414,10 @@
   author: H Liu, Y Lin, B Ibragimov, C Zhang
   year: 2020
   journal: Biomedical Signal Processing and Control
-- title: 'Auto‐segmentation of organs at risk for head and neck radiotherapy planning: from atlas‐based to deep learning methods'
-  author: T Vrtovec, D Močnik, P Strojan, F Pernuš, B Ibragimov
-  year: 2020
-  journal: Medical physics 47 (9), e929-e950
+- title: 'Learning to Stabilize: A Policy-Based Approach to Physics Simulation Parameter Control'
+  author: Y Liu, M Marchal, P Kry, K Erleben, S Andrews
+  year: 2026
+  journal: Proceedings of the 19th ACM SIGGRAPH Conference on Motion, Interaction, and …
 - title: 'ARCGym: Benchmarking Deep Reinforcement Learning in Autonomous Robotic Colonoscopy'
   author: G Ji, M Finocchiaro, K Erleben, H Yin
   year: 2026
@@ -663,6 +663,10 @@
   author: S Andrews, K Erleben, F Jaillet, G Zachmann
   year: 2018
   journal: 'VRIPHYS 18: 14h Workshop on Virtual Reality Interactions and Physical …'
+- title: 'VRIPHYS 2018: Frontmatter'
+  author: S Andrews, K Erleben, F Jaillet, G Zachmann
+  year: 2018
+  journal: Eurographics Association
 - title: Foreword to the Special Section on VRIPHYS 2018
   author: S Andrews, K Erleben, F Jaillet, G Zachmann
   year: 2018
@@ -817,15 +821,21 @@
   author: MK Misztal, JA Bærentzen, F Anton, K Erleben
   year: 2009
   journal: Proceedings of the 18th international meshing roundtable
-- title: Spatial and Temporal Ray Diffenrentials
-  author: J Sporring, L Schjøth, K Erleben
-  year: 2009
-  journal: Department of Computer Science, University of Copenhagen
-- title: Three dimensional monocular human motion analysis in end-effector space
-  author: S Hauberg, J Lapuyade, M Engell-Nørregård, K Erleben, ...
-  authors_full: Søren Hauberg, Jerome Lapuyade, Morten Engell-Nørregård, Kenny Erleben, Kim Steenstrup Pedersen
-  year: 2009
-  journal: International Workshop on Energy Minimization Methods in Computer Vision and …
+- title: An expert consensus on identification likelihood in NeuroImaging data
+  author: CR Pernet, M Arvaneh, E Bannier, M Breakspear, V Calhoun, ...
+  authors_full: Cyril R Pernet, Mahnaz Arvaneh, Elise Bannier, Michael Breakspear, Vince Calhoun, Jason da Silva Castanheira, Arnaud Delorme, Simon Eickhoff, Anders Eklund, Alex Fornito, Melanie Ganz, Clara Moreau, Tom Nichols, Gustav Nilsonne, Robert Oostenveld, Bryan Paton, Petra Ritter, Ariel Rokem, Michael Schirner, James Mac Shine, Michel Thiebaut de Schotten, Bertrand Thirion, Mattia Veronese, Natalie Voets, BT Yeo
+  year: 2026
+  journal: arXiv preprint arXiv:2611.32330
+- title: 'PublicnEUro: A FAIR and TRUSTworthy infrastructure for controlled access to human neuroimaging data'
+  author: CR Pernet, S Heunis, M Hanke, A Dai, JB Poline, PS Jensen, M Nørgaard, ...
+  authors_full: Cyril R Pernet, Stephan Heunis, Michael Hanke, Alyssa Dai, Jean Baptiste Poline, Peter S Jensen, Martin Nørgaard, Melanie Ganz, Gitte M Knudsen
+  year: 2026
+  journal: arXiv preprint arXiv:2611.32355
+- title: 'Age-dependent structural brain aging in medication-free major depressive disorder: A multi-site analysis from COORDINATE-MDD consortium'
+  author: B Sharma, PL Ballester, L Minuzzi, W Xiao, M Antoniades, D Srinivasan, ...
+  authors_full: Bhanu Sharma, Pedro L Ballester, Luciano Minuzzi, Wenyi Xiao, Mathilde Antoniades, Dhivya Srinivasan, Guray Erus, Jose A Garcia, Yong Fan, Danilo Arnone, Stephen R Arnott, Taolin Chen, Ki Sueng Choi, Katharine Dunlop, Cherise Chin Fatt, Rachel D Woodham, Beata R Godlewska, Stefanie Hassel, Keith Ho, Andrew M McIntosh, Kun Qin, Susan Rotzinger, Matthew D Sacchet, Jonathan Savitz, Haochang Shou, Ashish Singh, Vibe G Frokjaer, Melanie Ganz, Aleks Stolicyn, Irina Strigo, Duygu Tosun, Dongtao Wei, Ian M Anderson, W Edward Craighead, JF William Deakin, Boadie W Dunlop, Rebecca Elliott, Qiyong Gong, Ian H Gotlib, Catherine J Harmer, Sidney H Kennedy, Gitte M Knudsen, Helen S Mayberg, Martin P Paulus, Jiang Qiu, Madhukar H Trivedi, Heather C Whalley, Chao-Gan Yan, Allan H Young, Christos Davatzikos, Cynthia HY Fu, Benicio N Frey
+  year: 2026
+  journal: Biological Psychiatry
 - title: 'Nationwide AI Models for Depression Prediction: Regional Generalizability and Culturally Sensitive Variable Selection'
   author: A Valentine, H Coupland, E Petersen, E Beaman, M Osler, A Feragen, ...
   authors_full: Alissa Valentine, Helen Coupland, Eike Petersen, Emily Beaman, Merete Osler, Aasa Feragen, Melanie Ganz
@@ -844,6 +854,11 @@
   authors_full: Melanie Ganz, Martin Norgaard, Cyril Pernet, Granville J. Matheson, Anthony Galassi, Eric G. Ceballos, Paul Wighton, Murat Bilgel, Cyrus Eierud, Gabriel Gonzalez-Escamilla, Joshua Buckholtz, Ross Blair, Christopher J Markiewicz, Nell Hardcastle, Douglas N. Greve, Adam G. Thomas, Russell A. Poldrack, Vince D. Calhoun, Robert B. Innis, Gitte M. Knudsen
   year: 2026
   journal: Journal of Cerebral Blood Flow & Metabolism, 0271678X261490245
+- title: 'Neurophysiological Correlates of Neuroanatomical Dimensions in Major Depressive Disorder: Electroencephalographic Markers of Brain Function and Treatment Outcome'
+  author: W Xiao, RD Woodham, M Antoniades, D Srinivasan, Y Fan, G Erus, ...
+  authors_full: Wenyi Xiao, Rachel D Woodham, Mathilde Antoniades, Dhivya Srinivasan, Yong Fan, Guray Erus, Jose A Garcia, Stephen R Arnott, Taolin Chen, Ki Sueng Choi, Cherise R Chin Fatt, Benicio N Frey, Faranak Farzan, Vibe G Frøkjær, Melanie Ganz, Beata R Godlewska, Stefanie Hassel, Keith Ho, Andrew M McIntosh, Kun Qin, Susan Rotzinger, Matthew D Sacchet, Jonathan Savitz, Haochang Shou, Ashish Singh, Aleks Stolicyn, Irina Strigo, Stephen C Strother, Duygu Tosun, Dongtao Wei, Roland Zahn, Ian M Anderson, W Edward Craighead, JF William Deakin, Boadie W Dunlop, Rebecca Elliott, Qiyong Gong, Ian H Gotlib, Catherine J Harmer, Sidney H Kennedy, Gitte M Knudsen, Helen S Mayberg, Martin P Paulus, Jiang Qiu, Madhukar H Trivedi, Heather C Whalley, Chao Gan Yan, Allan H Young, Christos Davatzikos, Cynthia HY Fu
+  year: 2026
+  journal: Biological psychiatry global open science
 - title: Prevalence of malformations of cortical development in patients with suspected epilepsy based on a clinical MRI dataset
   author: L Coll, J Díaz-i-Calvete, A Schiavone, H Kaas, M Prener, V Beliveau, ...
   authors_full: Llucia Coll, Júlia Díaz-i-Calvete, Alice Schiavone, Helene Kaas, Martin Prener, Vincent Beliveau, Gitte Moos Knudsen, Lars Hageman Pinborg, Melanie Ganz
@@ -856,8 +871,8 @@
   journal: Epileptic Disorders
 - title: 'Neuroanatomical dimensions in recent-onset depression: clinical profiles, inflammatory markers, and proteomic ageing'
   author: PA Lalousis, L Moles, M Antoniades, W Xiao, ACM Couch, G Erus, ...
-  authors_full: Paris Alexandros Lalousis, Louise Moles, Mathilde Antoniades, Wenyi Xiao, Amalie C. M. Couch, Guray Erus, Pranav Thokachichu, Dhivya Srinivasan, Yong Fan, Rachel D. Woodham, Danilo Arnone, Stephen R. Arnott, Taolin Chen, Ki Sueng Choi, Cherise Chin Fatt, Benicio N. Frey, Vibe G. Frokjaer, Melanie Ganz, Beata R. Godlewska, Stefanie Hassel, Keith Ho, Andrew M. McIntosh, Kun Qin, Susan Rotzinger, Matthew D. Sacchet, Jonathan Savitz, Haochang Shou, Aleks Stolicyn, Irina Strigo, Stephen C. Strother, Duygu Tosun, Teresa A. Victor, Dongtao Wei, Toby Wise, Roland Zahn, Ian M. Anderson, J.F. William Deakin, W. Edward Craighead, Boadie W. Dunlop, Rebecca Elliott, Qiyong Gong, Ian H. Gotlib, Catherine J. Harmer, Sidney H. Kennedy, Gitte M. Knudsen, Helen S. Mayberg, Martin P. Paulus, Jiang Qiu, Madhukar H. Trivedi, Heather C. Whalley, Chao-Gan Yan, Allan H. Young, Grace Jacobs, Nora Penzel, Raimo K.R. Salokangas, Eva Meisenzahl, Jarmo Hietala, Alessandro Bertolino, Rebekka Lencer, Stephen
-    Wood, Christos Pantelis, Georg Romer, Dominic Dwyer, Joseph Kambeitz, Lana Kambeitz-Ilankovic, Frauke Schultze-Lutter, Stephan Ruhrmann, Nicholas M. Barnes, Rachel Upthegrove, Nikolaos Koutsouleris, Christos Davatzikos, Cynthia H.Y. Fu
+  authors_full: Paris Alexandros Lalousis, Louise Moles, Mathilde Antoniades, Wenyi Xiao, Amalie CM Couch, Guray Erus, Pranav Thokachichu, Dhivya Srinivasan, Yong Fan, Rachel D Woodham, Danilo Arnone, Stephen R Arnott, Taolin Chen, Ki Sueng Choi, Cherise Chin Fatt, Benicio N Frey, Vibe G Frokjaer, Melanie Ganz, Beata R Godlewska, Stefanie Hassel, Keith Ho, Andrew M McIntosh, Kun Qin, Susan Rotzinger, Matthew D Sacchet, Jonathan Savitz, Haochang Shou, Aleks Stolicyn, Irina Strigo, Stephen C Strother, Duygu Tosun, Teresa A Victor, Dongtao Wei, Toby Wise, Roland Zahn, Ian M Anderson, JF William Deakin, W Edward Craighead, Boadie W Dunlop, Rebecca Elliott, Qiyong Gong, Ian H Gotlib, Catherine J Harmer, Sidney H Kennedy, Gitte M Knudsen, Helen S Mayberg, Martin P Paulus, Jiang Qiu, Madhukar H Trivedi, Heather C Whalley, Chao-Gan Yan, Allan H Young, Grace Jacobs, Nora Penzel, Raimo KR Salokangas, Eva Meisenzahl, Jarmo Hietala, Alessandro Bertolino, Rebekka Lencer, Stephen Wood, Christos Pantelis,
+    Georg Romer, Dominic Dwyer, Joseph Kambeitz, Lana Kambeitz-Ilankovic, Frauke Schultze-Lutter, Stephan Ruhrmann, Nicholas M Barnes, Rachel Upthegrove, Nikolaos Koutsouleris, Christos Davatzikos, Cynthia HY Fu
   year: 2026
   journal: medRxiv, 2026.06. 01.26354320
 - title: 'MOSAIC: A Multilingual, Taxonomy-Agnostic, and Computationally Efficient Approach for Radiological Report Classification in Low-Resource Settings'
@@ -869,11 +884,6 @@
   author: L Coll, T Waagstein Madsen, K Skak Madsen, M Ganz
   year: 2026
   journal: Scientific Data
-- title: 'Neurophysiological correlates of neuroanatomical dimensions in major depressive disorder: EEG markers of brain function and treatment outcome'
-  author: W Xiao, RD Woodham, M Antoniades, D Srinivasan, Y Fan, G Erus, ...
-  authors_full: Wenyi Xiao, Rachel D Woodham, Mathilde Antoniades, Dhivya Srinivasan, Yong Fan, Guray Erus, Jose A Garcia, Stephen R Arnott, Taolin Chen, Ki Sueng Choi, Cherise Chin Fatt, Benicio N Frey, Faranak Farzan, Vibe G Frokjaer, Melanie Ganz, Beata R Godlewska, Stefanie Hassel, Keith Ho, Andrew M McIntosh, Kun Qin, Susan Rotzinger, Matthew D Sacchet, Jonathan Savitz, Haochang Shou, Ashish Singh, Aleks Stolicyn, Irina Strigo, Stephen C Strother, Duygu Tosun, Dongtao Wei, Roland Zahn, Ian M Anderson, W Edward Craighead, JF William Deakin, Boadie W Dunlop, Rebecca Elliott, Qiyong Gong, Ian H Gotlib, Catherine J Harmer, Sidney H Kennedy, Gitte M Knudsen, Helen S Mayberg, Martin P Paulus, Jiang Qiu, Madhukar H Trivedi, Heather C Whalley, Chao-Gan Yan, Allan H Young, Christos Davatzikos, Cynthia HY Fu
-  year: 2026
-  journal: Biological Psychiatry Global Open Science
 - title: Regional Inequities and Cultural Sensitivity in AI Models for Psychiatric Care
   author: A Valentine, H Coupland, E Petersen, E Beaman, M Osler, A Feragen, ...
   authors_full: Alissa Andrea Valentine, Helen Coupland, Eike Petersen, Emily Eufaula Beaman, Merete Osler, Aasa Feragen, Melanie Ganz
@@ -902,6 +912,13 @@
   authors_full: Justine Y Hansen, Jouni Tuisku, Jarkko Johansson, Zeyu Chang, Colm McGinnity, Vincent Beliveau, Synthia Guimond, Melanie Ganz, Martin Norgaard, Marian Galovic, Gleb Bezgin, Sylvia ML Cox, Jarmo Hietala, Marco Leyton, Eliane Kobayashi, Pedro Rosa-Neto, Thomas Funck, Nicola Palomero-Gallagher, Gitte Moos Knudsen, Paul Marsden, Alexander Hammers, Lauri Nummenmaa, Lauri Tuominen, Bratislav Misic
   year: 2026
   journal: Brain Structure and Function
+- title: The Brain Imaging Data Structure (BIDS) Specification
+  author: A Oliver-Taylor, A Li, A Thomas, A Flinker, AS Wagner, A Karakuzu, ...
+  authors_full: Aaron Oliver-Taylor, Adam Li, Adam Thomas, Adeen Flinker, Adina S Wagner, Agah Karakuzu, Agnese Zazio, Aki Nikolaidis, Alberto Lazari, Alejandro de la Vega, Alessio Giacomel, Alex Rockhill, Alexander Jones, Alexander L Cohen, Alexander von Lautz, Alexandre D'Astous, Alexandre Gramfort, Alexandre Hutton, Alexandre Routier, Alexandru Foias, Ali Khan, Alizee Wickenheiser, Alyssa Dai, Amber R Hopkins, Ana Fouto, Anders Eklund, Andrea Pigorini, Andrew Hoopes, Andrew Jahn, Andrew Janke, Anibal Sólon, Anthony Galassi, Arianna Sala, Ariel Rokem, Arjen Stolk, Arman Jahanpour, Arnaud Delorme, Arnaud Marcoux, Arshitha Basavaraj, Ashley G Gillman, Athanasia Monika Mowinckel, Augustijn Vrolijk, Aysegul Gunduz, Azeez Adebimpe, B Nolan Nichols, Balint Kincses, Benjamin Beasley, Benjamin Dichter, Benjamin Gagl, Bertrand Thirion, Boris Clénet, Bradley Voytek, Brent McPherson, Brett L Foster, Brian A Wandell, Brian N Lundstrom, Camille Maumet, Carlo Miniussi, Cecile Madjar, Chloé Pasturel,
+    Chris Benjamin, Chris Gahnström, Chris Holdgraf, Chris J Gorgolewski, Chris Rorden, Christian Büchel, Christian Horea, Christine Rogers, Christophe Phillips, Christopher G Schwarz, Christopher J Honey, Christopher J Markiewicz, Christopher Lee-Messer, Clara Moreau, Clint Hansen, Cody Baker, Cyril Pernet, Cyrus Eierud, D Sturgeon, Dan Brady, Dan Levitas, Dan Lurie, Daniel A Handwerker, Daniel McCloy, David Alsop, David Boas, David Groppe, David Keator, David McAlpine, David Thomas, Dejan Draschkow, Desmond Oathes, Dianne Patterson, Dimitri Papadopoulos Orfanos, Dmitry Petrov, Dora Hermes, Dorien Huijser, Dorota Jarecka, Douglas N Greve, Duncan Macleod, Dung Truong, Dustin Moraczewski, Dylan Nielson, Eduard Ort, Eleonora Marcantoni, Elizabeth Bock, Elizabeth DuPre, Elke Warmerdam, Erdal Karaca, Eric A Earl, Eric Achten, Eric Bridgeford, Erin W Dickie, Ethan Blackwood, Eugene P Duff, Ezequiel Mikulan, Fabricio Cravo, Fede Raimondo, Felipe Orihuela-Espina, Fidel Alfaro Almagro, Filip Szczepankiewicz,
+    Filippo Maria Castelli, Franco Pestilli, Franklin W Feingold, François Tadel, Friederike Breuer, Gaia Rizzo, Gang Chen, Gaël Varoquaux, Ghislain Vaillant, Giacomo Bertazzoli, Giacomo Guidali, Giacomo Mazzamuto, Gilles de Hollander, Gio Piantoni, Giovanna Nordio, Gitte M Knudsen, Giulio Castegnaro, Giuseppe Gallitto, Graham Searle, Granville J Matheson, Gregory Kiar, Gregory Noack, Greydon Gilmore, Guillaume Flandin, Guiomar Niso, Gunnar Schaefer, Gustav Nilsonne, Hamish Innes-Brown, Hanne D Hansen
+  year: 2026
+  journal: Zenodo software 101, 10175845O
 - title: 'Associations of serotonin-related brain morphology in early adolescence with behavioral and emotional problems: a population-based neuroimaging study'
   author: D Koc, M Nørgaard, M Ganz, R Muetzel, H El Marroun, H Tiemeier, ...
   authors_full: D. Koc, M. Nørgaard, M. Ganz, R. Muetzel, H. El Marroun, H. Tiemeier, V. Frokjaer
@@ -1103,23 +1120,27 @@
   journal: BMC psychiatry
 - title: 'AI-based dimensional neuroimaging system for characterizing heterogeneity in brain structure and function in major depressive disorder: COORDINATE-MDD consortium design and …'
   author: CHY Fu, G Erus, Y Fan, M Antoniades, D Arnone, SR Arnott, T Chen, ...
-  authors_full: Cynthia HY Fu, Guray Erus, Yong Fan, Mathilde Antoniades, Danilo Arnone, Stephen R Arnott, Taolin Chen, Ki Sueng Choi, Cherise Chin Fatt, Benicio N Frey, Vibe G Frokjaer, Melanie Ganz, Jose Garcia, Beata R Godlewska, Stefanie Hassel, Keith Ho, Andrew M McIntosh, Kun Qin, Susan Rotzinger, Matthew D Sacchet, Jonathan Savitz, Haochang Shou, Ashish Singh, Aleks Stolicyn, Irina Strigo, Stephen C Strother, Duygu Tosun, Teresa A Victor, Dongtao Wei, Toby Wise, Rachel D Woodham, Roland Zahn, Ian M Anderson, JF William Deakin, Boadie W Dunlop, Rebecca Elliott, Qiyong Gong, Ian H Gotlib, Catherine J Harmer, Sidney H Kennedy, Gitte M Knudsen, Helen S Mayberg, Martin P Paulus, Jiang Qiu, Madhukar H Trivedi, Heather C Whalley, Chao-Gan Yan, Allan H Young, Christos Davatzikos
+  authors_full: ''
   year: 2023
   journal: BMC psychiatry
+- title: BIDS-specification
+  author: A Oliver-Taylor, A Li, A Thomas, A Flinker, AS Wagner, A Karakuzu, ...
+  authors_full: ''
+  year: 2023
+  journal: Zenodo
 - title: FAIMI Preface
   author: E Puyol-Antón, A Feragen, AP King, E Ferrante, V Cheplygina, M Ganz, ...
-  authors_full: Esther Puyol-Antón, Aasa Feragen, Andrew P King, Enzo Ferrante, Veronika Cheplygina, Melanie Ganz, Ben Glocker, Daniel Moyer, Eike Petersen
+  authors_full: ''
   year: 2023
   journal: Lecture Notes in Computer Science (including subseries Lecture Notes in …
 - title: Research Article Postprocessing of MRIs Using FreeSurfer in Epilepsy Surgery Patients Provides an Excellent Imaging Marker of Hippocampal Sclerosis but Fails to Separate Subtypes
   author: AG Kloster, G Opheim, KÅ Alfstad, KB Larsen, P Niehusmann, E Holm, ...
-  authors_full: Ane G Kloster, Giske Opheim, Kristin Å Alfstad, Karen B Larsen, Pitt Niehusmann, Emil Holm, Philip Fink-Jensen, Eva Løbner Lund, Bo Jespersen, Jugoslav Ivanovic, Guido Rubboli, Camilla G Madsen, Pål B Marthinsen, Melanie Ganz, Morten Lossius, Lars H Pinborg
+  authors_full: ''
   year: 2023
   journal: ''
 - title: Why is the winner the best?
   author: M Eisenmann, A Reinke, V Weru, MD Tizabi, F Isensee, TJ Adler, S Ali, ...
-  authors_full: Matthias Eisenmann, Annika Reinke, Vivienn Weru, Minu D Tizabi, Fabian Isensee, Tim J Adler, Sharib Ali, Vincent Andrearczyk, Marc Aubreville, Ujjwal Baid, Spyridon Bakas, Niranjan Balu, Sophia Bano, Jorge Bernal, Sebastian Bodenstedt, Alessandro Casella, Veronika Cheplygina, Marie Daum, Marleen De Bruijne, Adrien Depeursinge, Reuben Dorent, Jan Egger, David G Ellis, Sandy Engelhardt, Melanie Ganz, Noha Ghatwary, Gabriel Girard, Patrick Godau, Anubha Gupta, Lasse Hansen, Kanako Harada, Mattias P Heinrich, Nicholas Heller, Alessa Hering, Arnaud Huaulmé, Pierre Jannin, Ali Emre Kavur, Oldřich Kodym, Michal Kozubek, Jianning Li, Hongwei Li, Jun Ma, Carlos Martín-Isla, Bjoern Menze, Alison Noble, Valentin Oreiller, Nicolas Padoy, Sarthak Pati, Kelly Payette, Tim Rädsch, Jonathan Rafael-Patiño, Vivek Singh Bawa, Stefanie Speidel, Carole H Sudre, Kimberlin van Wijnen, Martin Wagner, Donglai Wei, Amine Yamlahi, Moi Hoon Yap, Chun Yuan, Maximilian Zenk, Aneeq Zia, David Zimmerer,
-    Dogu Baran Aydogan, Binod Bhattarai, Louise Bloch, Raphael Brüngel, Jihoon Cho, Chanyeol Choi, Qi Dou, Ivan Ezhov, Christoph M Friedrich, Clifton D Fuller, Rebati Raman Gaire, Adrian Galdran, Álvaro García Faura, Maria Grammatikopoulou, SeulGi Hong, Mostafa Jahanifar, Ikbeom Jang, Abdolrahim Kadkhodamohammadi, Inha Kang, Florian Kofler, Satoshi Kondo, Hugo Kuijf, Mingxing Li, Minh Luu, Tomaž Martinčič, Pedro Morais, Mohamed A Naser, Bruno Oliveira, David Owen, Subeen Pang, Jinah Park, Sung-Hong Park, Szymon Plotka, Elodie Puybareau, Nasir Rajpoot, Kanghyun Ryu, Numan Saeed, Adam Shephard, Pengcheng Shi, Dejan Štepec, Ronast Subedi, Guillaume Tochon, Helena R Torres, Helene Urien, João L Vilaça, Kareem A Wahid, Haojie Wang, Jiacheng Wang, Liansheng Wang, Xiyue Wang, Benedikt Wiestler, Marek Wodzinski, Fangfang Xia, Juanying Xie, Zhiwei Xiong, Sen Yang, Yanwu Yang, Zixuan Zhao, Klaus Maier-Hein, Paul F Jäger, Annette Kopp-Schneider, Lena Maier-Hein
+  authors_full: ''
   year: 2023
   journal: Proceedings of the IEEE/CVF conference on computer vision and Pattern …
 - title: Selective MRI reacquisition to extend the working range of retrospective motion correction
@@ -1133,9 +1154,7 @@
   journal: Acta Neurologica Scandinavica
 - title: 'Biomedical image analysis competitions: The state of current participation practice'
   author: M Eisenmann, A Reinke, V Weru, MD Tizabi, F Isensee, TJ Adler, ...
-  authors_full: Matthias Eisenmann, Annika Reinke, Vivienn Weru, Minu Dietlinde Tizabi, Fabian Isensee, Tim J Adler, Patrick Godau, Veronika Cheplygina, Michal Kozubek, Sharib Ali, Anubha Gupta, Jan Kybic, Alison Noble, Carlos Ortiz de Solórzano, Samiksha Pachade, Caroline Petitjean, Daniel Sage, Donglai Wei, Elizabeth Wilden, Deepak Alapatt, Vincent Andrearczyk, Ujjwal Baid, Spyridon Bakas, Niranjan Balu, Sophia Bano, Vivek Singh Bawa, Jorge Bernal, Sebastian Bodenstedt, Alessandro Casella, Jinwook Choi, Olivier Commowick, Marie Daum, Adrien Depeursinge, Reuben Dorent, Jan Egger, Hannah Eichhorn, Sandy Engelhardt, Melanie Ganz, Gabriel Girard, Lasse Hansen, Mattias Heinrich, Nicholas Heller, Alessa Hering, Arnaud Huaulmé, Hyunjeong Kim, Bennett Landman, Hongwei Bran Li, Jianning Li, Jun Ma, Anne Martel, Carlos Martín-Isla, Bjoern Menze, Chinedu Innocent Nwoye, Valentin Oreiller, Nicolas Padoy, Sarthak Pati, Kelly Payette, Carole Sudre, Kimberlin van Wijnen, Armine Vardazaryan, Tom Vercauteren,
-    Martin Wagner, Chuanbo Wang, Moi Hoon Yap, Zeyun Yu, Chun Yuan, Maximilian Zenk, Aneeq Zia, David Zimmerer, Rina Bao, Chanyeol Choi, Andrew Cohen, Oleh Dzyubachyk, Adrian Galdran, Tianyuan Gan, Tianqi Guo, Pradyumna Gupta, Mahmood Haithami, Edward Ho, Ikbeom Jang, Zhili Li, Zhengbo Luo, Filip Lux, Sokratis Makrogiannis, Dominik Müller, Young-tack Oh, Subeen Pang, Constantin Pape, Gorkem Polat, Charlotte Rosalie Reed, Kanghyun Ryu, Tim Scherr, Vajira Thambawita, Haoyu Wang, Xinliang Wang, Kele Xu, Hung Yeh, Doyeob Yeo, Yixuan Yuan, Yan Zeng, Xin Zhao, Julian Abbing, Jannes Adam, Nagesh Adluru, Niklas Agethen, Salman Ahmed, Yasmina Al Khalil, Mireia Alenyà, Esa Alhoniemi, Chengyang An, Talha Anwar, Tewodros Weldebirhan Arega, Netanell Avisdris, Dogu Baran Aydogan, Yingbin Bai, Maria Baldeon Calisto, Berke Doga Basaran, Marcel Beetz, Cheng Bian, Hao Bian, Kevin Blansit, Louise Bloch, Robert Bohnsack, Sara Bosticardo, Jack Breen, Mikael Brudfors, Raphael Brüngel, Mariano Cabezas, Alberto
-    Cacciola, Zhiwei Chen, Yucong Chen, Daniel Tianming Chen, Minjeong Cho, Min-Kook Choi, Chuantao Xie Chuantao Xie, Dana Cobzas, Julien Cohen-Adad, Jorge Corral Acero, Sujit Kumar Das, Marcela de Oliveira, Hanqiu Deng, Guiming Dong, Lars Doorenbos, Cory Efird, Sergio Escalera, Di Fan, Mehdi Fatan Serj, Alexandre Fenneteau, Lucas Fidon, Patryk Filipiak
+  authors_full: ''
   year: 2022
   journal: arXiv preprint arXiv:2212.08568
 - title: Psilocybin modulation of time-varying functional connectivity is associated with plasma psilocin and subjective effects
@@ -1246,29 +1265,6 @@
   author: M Ganz, SH Holm, A Feragen
   year: 2021
   journal: ICML 2021 Workshop Interpretable Machine Learning in Healthcare
-- title: A high-resolution in vivo atlas of the human brain's benzodiazepine binding site of GABA (A) receptors
-  author: M Norgaard, V Beliveau, M Ganz, C Svarer, LH Pinborg, SH Keller, ...
-  authors_full: ''
-  year: 2021
-  journal: Neuroimage
-- title: A high-resolution in vivo atlas of the human brain's benzodiazepine binding site of GABAA receptors
-  author: M Nørgaard, V Beliveau, M Ganz, C Svarer, LH Pinborg, SH Keller, ...
-  authors_full: Martin Nørgaard, Vincent Beliveau, Melanie Ganz, Claus Svarer, Lars H Pinborg, Sune H Keller, Peter S Jensen, Douglas N. Greve, Gitte M. Knudsen
-  year: 2021
-  journal: Neuroimage
-- title: Reward processing in major depressive disorder and prediction of treatment response–Neuropharm study
-  author: IM Brandt, K Köhler-Forsberg, M Ganz, B Ozenne, MB Jorgensen, ...
-  authors_full: Ida Marie Brandt, Kristin Köhler-Forsberg, Melanie Ganz, Brice Ozenne, Martin B. Jorgensen, Asbjorn Poulsen, Gitte M. Knudsen, Vibe G. Frokjaer, Patrick M. Fisher
-  year: 2021
-  journal: European Neuropsychopharmacology
-- title: Kan kunstig intelligens give fair forudsigelser?
-  author: SH Holm, M Ganz, A Feragen
-  year: 2020
-  journal: https://videnskab.dk/forskerzonen/teknologi-innovation/kan-kunstig …
-- title: False positive rates in positron emission tomography (PET) voxelwise analyses
-  author: M Ganz, M Noergaard, V Beliveau, C Svarer, GM Knudsen, DN Greve
-  year: 2020
-  journal: Journal of Cerebral Blood Flow & Metabolism
 - title: Evaluation of a volume and intensity-based FLAIR algorithm developed to assist in DWI-FLAIR mismatch assessment in wake-up stroke
   author: CJM Offersen, J Johansen, AH Brandt, TC Truelsen, S Darkner, A Pai, ...
   authors_full: Cecilie Juul Mørck Offersen, Jacob Johansen, Andreas Hjelm Brandt, Thomas Clement Truelsen, Sune Darkner, Akshay Pai, Michael Bachmann Nielsen, Jonathan Frederik Carlsen
@@ -1564,10 +1560,11 @@
   authors_full: ''
   year: 2013
   journal: European Congress of Radiology-ECR
-- title: Locally orderless registration
-  author: S Darkner, J Sporring
-  year: 2012
-  journal: IEEE transactions on pattern analysis and machine intelligence
+- title: Modernisering af skatteforvaltningslovens genoptagelsesregler
+  author: N Winther-Sørensen, BS Rasmussen, I Langhave, K Pedersen, K Okholm, ...
+  authors_full: ''
+  year: 2026
+  journal: Skatteministeriet
 - title: 'MIPLS2: Exploiting PLS2 to impute missing values in a two-block system with multiple response variables'
   author: A Tashk, KM Sørensen, SB Engelsen, KS Pedersen, CE Eskildsen
   year: 2025
@@ -1594,10 +1591,20 @@
   author: R Hunt, KS Pedersen
   year: 2025
   journal: arXiv preprint arXiv:2502.04541
+- title: 'Tripelbeskatning: Rette indkomstmodtager'
+  author: N Winther-Sørensen, BS Rasmussen, I Langhave, K Pedersen, K Okholm, ...
+  authors_full: ''
+  year: 2025
+  journal: Skatteministeriet
 - title: 'Ikpls: Improved kernel partial least squares and fast cross-validation algorithms for python with cpu and gpu implementations using numpy and jax'
   author: OCG Engstrøm, ES Dreier, BM Jespersen, KS Pedersen
   year: 2024
   journal: Journal of Open Source Software
+- title: 'Finansielle kryptoaktiver: Beskatning af gevinst og tab ved handel med finansielle kryptoaktiver'
+  author: N Winther-Sørensen, BS Rasmussen, I Langhave, K Pedersen, K Okholm, ...
+  authors_full: ''
+  year: 2024
+  journal: Skatteministeriet
 - title: Analyzing near-infrared hyperspectral imaging for protein content regression and grain variety classification using bulk references and varying grain-to-background ratios
   author: OCG Engstrøm, ES Dreier, BM Jespersen, KS Pedersen
   year: 2023
@@ -1618,6 +1625,11 @@
   author: ES Dreier, KM Sorensen, T Lund-Hansen, BM Jespersen, KS Pedersen
   year: 2022
   journal: Journal of Near Infrared Spectroscopy
+- title: 'Den tredje gruppe på arbejdsmarkedet: Delrapport II'
+  author: N Winther-Sørensen, BS Rasmussen, I Langhave, K Pedersen, K Okholm, ...
+  authors_full: ''
+  year: 2022
+  journal: Skatteministeriet
 - title: Predicting protein content in grain using hyperspectral deep learning
   author: OCG Engstrøm, ES Dreier, KS Pedersen
   year: 2021
@@ -1756,6 +1768,11 @@
   author: H Aanæs, AL Dahl, KS Pedersen
   year: 2010
   journal: 5th International Symposium on 3D Data Processing, Visualization and …
+- title: Three dimensional monocular human motion analysis in end-effector space
+  author: S Hauberg, J Lapuyade, M Engell-Nørregård, K Erleben, ...
+  authors_full: Søren Hauberg, Jerome Lapuyade, Morten Engell-Nørregård, Kenny Erleben, Kim Steenstrup Pedersen
+  year: 2009
+  journal: International Workshop on Energy Minimization Methods in Computer Vision and …
 - title: On the rate of structural change in scale spaces
   author: D Gustavsson, KS Pedersen, F Lauze, M Nielsen
   year: 2009
@@ -1905,6 +1922,18 @@
   author: K Pedersen, M Nielsen
   year: 1999
   journal: Scale-Space Theories in Computer Vision
+- title: Yersiniosis versus pseudotuberculosis (in deer).
+  author: K Pedersen
+  year: 1992
+  journal: ''
+- title: Pseudotuberculosis (Yersinia infection) in farmed deer in Denmark.
+  author: K Pedersen, JS Nielsen, PG Poulsen, H Kriener
+  year: 1992
+  journal: ''
+- title: Pseudotuberkulose hos farmhjorte i Danmark.
+  author: K Pedersen, JS Nielsen, PG Poulsen, H Kreiner
+  year: 1992
+  journal: Dansk Veterinaertidsskrift
 - title: 'Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models'
   author: Y Duan, H Yin, A Longhini, C Tang, D Kragic
   year: 2026
@@ -2132,19 +2161,19 @@
   author: GQ Zhang, M Xie, H Yin, L Wang, HJ Yang
   year: 2009
   journal: International Conference on Intelligent Robotics and Applications
+- title: 'Beyond Predefined Actions: Integrating Behavior Trees and Dynamic Movement Primitives for Robot Learning from Demonstration'
+  author: DC Domínguez, E Schaffernicht, T Stoyanov
+  year: 2026
+  journal: 'Intelligent Autonomous Systems 19: Proceedings of the 19th International …'
 - title: The First WARA Robotics Mobile Manipulation Challenge-Lessons Learned
   author: DC Domínguez, M Iannotta, A Kashyap, S Sun, Y Yang, C Cella, ...
   authors_full: David Cáceres Domínguez, Marco Iannotta, Abhishek Kashyap, Shuo Sun, Yuxuan Yang, Christian Cella, Matteo Colombo, Martina Pelosi, Giuseppe F. Preziosa, Alessandra Tafuro, Isacco Zappa, Finn Busch, Yifei Dong, Alberta Longhini, Haofei Lu, Rafael I. Cabral Muchacho, Jonathan Styrud, Sebastiano Fregnan, Marko Guberina, Zheng Jia, Graziano Carriero, Sofia Lindqvist, Silvio Di Castro, Matteo Iovino
   year: 2025
   journal: 2025 European Conference on Mobile Robots (ECMR)
-- title: 'Beyond predefined actions: Integrating behavior trees and dynamic movement primitives for robot learning from demonstration'
-  author: DC Domínguez, E Schaffernicht, T Stoyanov
+- title: Learning interpretable robot policies from demonstration
+  author: D Caceres Dominguez
   year: 2025
-  journal: arXiv preprint arXiv:2505.08625
-- title: Learning Interpretable Robot Policies from Demonstration
-  author: DC Dominguez
-  year: 2025
-  journal: Ph. D. dissertation, Örebro University
+  journal: Örebro University
 - title: Evaluating behavior trees
   author: S Gugliermo, D Cáceres Domínguez, M Iannotta, T Stoyanov, ...
   authors_full: Simona Gugliermo, David Cáceres Domínguez, Marco Iannotta, Todor Stoyanov, Erik Schaffernicht
@@ -2173,6 +2202,14 @@
   authors_full: José Carlos Castillo, David Cáceres-Domínguez, Fernando Alonso-Martín, Álvaro Castro-González, Miguel Ángel Salichs
   year: 2017
   journal: International Conference on Social Robotics
+- title: Limits of Cell Sensing in Observer-Absorber Assemblies
+  author: JB Kirkegaard, A Alonso, RG Endres
+  year: 2026
+  journal: arXiv preprint arXiv:2611.14150
+- title: Energetic costs of reaching the physical limits of sensing
+  author: A Alonso, JB Kirkegaard, RG Endres
+  year: 2026
+  journal: arXiv preprint arXiv:2611.14145
 - title: 'Discrete Inverse Rendering: Biological Image Analysis with Integer Programming'
   author: F Zdyb, JB Kirkegaard
   year: 2026
@@ -2451,6 +2488,11 @@
   authors_full: ''
   year: 2026
   journal: Neuroscience & Biobehavioral Reviews
+- title: A Comparison and Validation of BIDS Apps for Preprocessing of [ 11C]UCB-J PET data
+  author: G Haver, GJ Matheson, H Yngwe, M Andersson, NK Edvall, M Noergaard, ...
+  authors_full: ''
+  year: 2026
+  journal: bioRxiv, 2026.10. 28.762181
 - title: 'nipy/nipype: 1.11. 0 (Version 1.11. 0)[Computer software]'
   author: O Esteban, CJ Markiewicz, C Burns, M Goncalves, D Jarecka, E Ziegler, ...
   authors_full: ''
@@ -2546,6 +2588,15 @@
   authors_full: Mattia Veronese, Gaia Rizzo, Martin Belzunce, Julia Schubert, Graham Searle, Alex Whittington, Ayla Mansur, Joel Dunn, Andrew Reader, Roger N Gunn
   year: 2021
   journal: Journal of Cerebral Blood Flow & Metabolism
+- title: False positive rates in positron emission tomography (PET) voxelwise analyses
+  author: M Nørgaard, M Ganz, V Beliveau, C Svarer, GM Knudsen, DN Greve
+  year: 2021
+  journal: Journal of Cerebral Blood Flow & Metabolism
+- title: A high-resolution in vivo atlas of the human brain's benzodiazepine binding site of GABAA receptors
+  author: M Nørgaard, V Beliveau, M Ganz, C Svarer, LH Pinborg, SH Keller, ...
+  authors_full: Martin Nørgaard, Vincent Beliveau, Melanie Ganz, Claus Svarer, Lars H Pinborg, Sune H Keller, Peter S Jensen, Douglas N. Greve, Gitte M. Knudsen
+  year: 2021
+  journal: Neuroimage
 - title: 'nipy/nipype: 1.5. 1'
   author: O Esteban, CJ Markiewicz, C Burns, M Goncalves, D Jarecka, E Ziegler, ...
   authors_full: ''
@@ -2655,6 +2706,41 @@
   author: M Nørgaard, JS Møller, AG Gonzalez
   year: 2014
   journal: ''
+- title: 'Learn Together Stop Apart: An Inclusive Approach to Ensemble Pruning'
+  author: B Ibragimov, G Gusev
+  year: 2024
+  journal: Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and …
+- title: 'Auto‐segmentation of organs at risk for head and neck radiotherapy planning: from atlas‐based to deep learning methods'
+  author: T Vrtovec, D Močnik, P Strojan, F Pernuš, B Ibragimov
+  year: 2020
+  journal: Medical physics 47 (9), e929-e950
+- title: Spatial and Temporal Ray Diffenrentials
+  author: J Sporring, L Schjøth, K Erleben
+  year: 2009
+  journal: Department of Computer Science, University of Copenhagen
+- title: 'Neurophysiological correlates of neuroanatomical dimensions in major depressive disorder: EEG markers of brain function and treatment outcome'
+  author: W Xiao, RD Woodham, M Antoniades, D Srinivasan, Y Fan, G Erus, ...
+  authors_full: Wenyi Xiao, Rachel D Woodham, Mathilde Antoniades, Dhivya Srinivasan, Yong Fan, Guray Erus, Jose A Garcia, Stephen R Arnott, Taolin Chen, Ki Sueng Choi, Cherise Chin Fatt, Benicio N Frey, Faranak Farzan, Vibe G Frokjaer, Melanie Ganz, Beata R Godlewska, Stefanie Hassel, Keith Ho, Andrew M McIntosh, Kun Qin, Susan Rotzinger, Matthew D Sacchet, Jonathan Savitz, Haochang Shou, Ashish Singh, Aleks Stolicyn, Irina Strigo, Stephen C Strother, Duygu Tosun, Dongtao Wei, Roland Zahn, Ian M Anderson, W Edward Craighead, JF William Deakin, Boadie W Dunlop, Rebecca Elliott, Qiyong Gong, Ian H Gotlib, Catherine J Harmer, Sidney H Kennedy, Gitte M Knudsen, Helen S Mayberg, Martin P Paulus, Jiang Qiu, Madhukar H Trivedi, Heather C Whalley, Chao-Gan Yan, Allan H Young, Christos Davatzikos, Cynthia HY Fu
+  year: 2026
+  journal: Biological Psychiatry Global Open Science
+- title: A high-resolution in vivo atlas of the human brain's benzodiazepine binding site of GABA (A) receptors
+  author: M Norgaard, V Beliveau, M Ganz, C Svarer, LH Pinborg, SH Keller, ...
+  authors_full: ''
+  year: 2021
+  journal: Neuroimage
+- title: Reward processing in major depressive disorder and prediction of treatment response–Neuropharm study
+  author: IM Brandt, K Köhler-Forsberg, M Ganz, B Ozenne, MB Jorgensen, ...
+  authors_full: Ida Marie Brandt, Kristin Köhler-Forsberg, Melanie Ganz, Brice Ozenne, Martin B. Jorgensen, Asbjorn Poulsen, Gitte M. Knudsen, Vibe G. Frokjaer, Patrick M. Fisher
+  year: 2021
+  journal: European Neuropsychopharmacology
+- title: Kan kunstig intelligens give fair forudsigelser?
+  author: SH Holm, M Ganz, A Feragen
+  year: 2020
+  journal: https://videnskab.dk/forskerzonen/teknologi-innovation/kan-kunstig …
+- title: Locally orderless registration
+  author: S Darkner, J Sporring
+  year: 2012
+  journal: IEEE transactions on pattern analysis and machine intelligence
 - title: Uplift modelling via gradient boosting
   author: B Ibragimov, A Vakhrushev
   year: 2024
